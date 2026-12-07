@@ -1,0 +1,14 @@
+{
+  "name": "Magnetic North",
+  "short_name": "Magnetic North",
+  "description": "Live compass and WMM2025 magnetic declination",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c1827",
+  "theme_color": "#0c1827",
+  "icons": [
+    {"src":"icons/compass.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
